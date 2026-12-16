@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160d20">
+  <title>ارتباط با امیرعباس</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="icon" aria-hidden="true">💌</div>
+    <p class="eyebrow">CONTACT</p>
+    <h1>ارتباط با ما</h1>
+    <p class="description">
+      پیام، پیشنهاد یا نظرت رو برام بفرست؛ خوشحال می‌شم بخونمش.
+    </p>
+
+    <form id="contactForm">
+      <div class="field">
+        <label for="name">👤 نام شما</label>
+        <input id="name" name="name" type="text" maxlength="100" placeholder="نام خود را وارد کنید">
+      </div>
+
+      <div class="field">
+        <label for="phone">📞 شماره تماس <span>(اختیاری)</span></label>
+        <input id="phone" name="phone" type="tel" maxlength="50" placeholder="شماره تماس">
+      </div>
+
+      <div class="field">
+        <label for="email">📧 ایمیل <span>(اختیاری)</span></label>
+        <input id="email" name="email" type="email" maxlength="150" placeholder="example@email.com">
+      </div>
+
+      <div class="field">
+        <label for="telegram">✈️ آیدی تلگرام <span>(اختیاری)</span></label>
+        <input id="telegram" name="telegram" type="text" maxlength="100" placeholder="@username">
+      </div>
+
+      <div class="field">
+        <label for="rubika">💬 آیدی روبیکا <span>(اختیاری)</span></label>
+        <input id="rubika" name="rubika" type="text" maxlength="100" placeholder="آیدی روبیکا">
+      </div>
+
+      <div class="field">
+        <label for="message">📝 پیام شما</label>
+        <textarea id="message" name="message" maxlength="3000" required placeholder="پیامت رو اینجا بنویس..."></textarea>
+      </div>
+
+      <div class="consent">
+        <label class="check">
+          <input id="shareLocation" type="checkbox">
+          <span>مایلم موقعیت مکانی تقریبی‌ام را هم ارسال کنم. (اختیاری)</span>
+        </label>
+        <p>موقعیت فقط در صورت انتخاب این گزینه و تأیید درخواست مرورگر دریافت می‌شود. بدون آن هم می‌توانی پیام بفرستی.</p>
+      </div>
+
+      <div class="honeypot" aria-hidden="true">
+        <label for="website">وب‌سایت</label>
+        <input id="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <button id="submitButton" type="submit">ارسال پیام <span>➜</span></button>
+      <div id="status" role="status" aria-live="polite"></div>
+    </form>
+
+    <p class="privacy">
+      با ارسال فرم، اطلاعاتی را که خودت وارد کرده‌ای برای صاحب این سایت می‌فرستی.
+      اطلاعات تماس را فقط در صورت تمایل وارد کن.
+    </p>
+
+    <footer>
+      <span>اعتماد شما، اعتبار ماست.</span>
+      <strong>طراحی شده توسط 𝒂𝒎𝒊𝒓𝒂𝒃𝒃𝒂𝒔</strong>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
